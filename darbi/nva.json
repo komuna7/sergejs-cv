@@ -1,55 +1,7 @@
 {
- "updated": "2026-11-29",
- "scanned": 1208,
+ "updated": "2026-11-30",
+ "scanned": 921,
  "jobs": [
-  {
-   "id": "261028-50",
-   "title": "Remontstrādnieks",
-   "reg": "90000012827",
-   "place": "Mazcenu aleja 4A, Jaunmārupe, Mārupes pag., Mārupes nov.",
-   "from": 951.0,
-   "to": 951.0,
-   "deadline": "2026-11-30",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/467707183",
-   "strong": true
-  },
-  {
-   "id": "261103-197",
-   "title": "Santehniķis",
-   "reg": "40103280684",
-   "place": "Institūta iela 14, Ulbroka, Stopiņu pag., Ropažu nov.",
-   "from": 1600.0,
-   "to": 2000.0,
-   "deadline": "2026-11-30",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/468309155",
-   "strong": true
-  },
-  {
-   "id": "261113-46",
-   "title": "Tehniskais strādnieks",
-   "reg": "40900028169",
-   "place": "Altonavas iela 6, Rīga",
-   "from": 780.0,
-   "to": 780.0,
-   "deadline": "2026-11-30",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/470177097",
-   "strong": true
-  },
-  {
-   "id": "261103-105",
-   "title": "Ēku ekspluatācijas un aprīkojuma nodrošinājuma inženieris",
-   "reg": "90009225180",
-   "place": "Ādažu militārā bāze, Kadaga, Ādažu pag., Ādažu nov.",
-   "from": 1619.0,
-   "to": 1798.0,
-   "deadline": "2026-11-30",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/468271900",
-   "strong": true
-  },
   {
    "id": "261123-123",
    "title": "Santehniķis",
@@ -219,15 +171,39 @@
    "strong": true
   },
   {
-   "id": "261123-167",
+   "id": "261130-46",
    "title": "Tehniskais strādnieks",
    "reg": "90000082152",
    "place": "Klintslejas 4, Murjāņi, Sējas pag., Saulkrastu nov.",
-   "from": 800.0,
-   "to": 820.0,
+   "from": 820.0,
+   "to": 850.0,
    "deadline": "2026-12-30",
    "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/470854156",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/471412130",
+   "strong": true
+  },
+  {
+   "id": "261103-105",
+   "title": "Ēku ekspluatācijas un aprīkojuma nodrošinājuma inženieris",
+   "reg": "90009225180",
+   "place": "Ādažu militārā bāze, Kadaga, Ādažu pag., Ādažu nov.",
+   "from": 1619.0,
+   "to": 1798.0,
+   "deadline": "2026-12-30",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/468271900",
+   "strong": true
+  },
+  {
+   "id": "261103-197",
+   "title": "Santehniķis",
+   "reg": "40103280684",
+   "place": "Institūta iela 14, Ulbroka, Stopiņu pag., Ropažu nov.",
+   "from": 1600.0,
+   "to": 2000.0,
+   "deadline": "2026-12-31",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/468309155",
    "strong": true
   },
   {
@@ -243,16 +219,16 @@
    "strong": true
   },
   {
-   "id": "261102-99",
-   "title": "Labiekārtošanas strādnieks",
+   "id": "261028-50",
+   "title": "Remontstrādnieks",
    "reg": "90000012827",
-   "place": "Daugavas iela 29, Mārupe, Mārupes nov.",
-   "from": 1000.0,
-   "to": 1286.0,
-   "deadline": "2026-11-30",
+   "place": "Mazcenu aleja 4A, Jaunmārupe, Mārupes pag., Mārupes nov.",
+   "from": 951.0,
+   "to": 951.0,
+   "deadline": "2027-01-31",
    "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/468089183",
-   "strong": false
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/467707183",
+   "strong": true
   },
   {
    "id": "261124-138",
