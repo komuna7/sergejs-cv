@@ -1,19 +1,7 @@
 {
- "updated": "2026-12-01",
- "scanned": 969,
+ "updated": "2026-12-02",
+ "scanned": 1052,
  "jobs": [
-  {
-   "id": "261123-123",
-   "title": "Santehniķis",
-   "reg": "40900021777",
-   "place": "Mālkalnes prospekts 43, Ogre, Ogres nov.",
-   "from": 855.0,
-   "to": 855.0,
-   "deadline": "2026-12-02",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/470825929",
-   "strong": true
-  },
   {
    "id": "261113-74",
    "title": "Ēku un apsaimniekojamās teritorijas pārzinis",
@@ -87,6 +75,18 @@
    "strong": true
   },
   {
+   "id": "261123-123",
+   "title": "Santehniķis",
+   "reg": "40900021777",
+   "place": "Mālkalnes prospekts 43, Ogre, Ogres nov.",
+   "from": 855.0,
+   "to": 855.0,
+   "deadline": "2026-12-15",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/470825929",
+   "strong": true
+  },
+  {
    "id": "261119-59",
    "title": "Tehniskais strādnieks",
    "reg": "40900016348",
@@ -147,7 +147,7 @@
    "strong": true
   },
   {
-   "id": "261123-173",
+   "id": "261202-100",
    "title": "Remontstrādnieks",
    "reg": "90000024455",
    "place": "Skolas iela 2, Ikšķile, Ogres nov.",
@@ -155,7 +155,7 @@
    "to": 810.0,
    "deadline": "2026-12-30",
    "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/470858868",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/471730854",
    "strong": true
   },
   {
@@ -192,6 +192,18 @@
    "deadline": "2026-12-30",
    "load": "Viena vesela slodze",
    "url": "https://cvvp.nva.gov.lv/#/pub/vakances/468271900",
+   "strong": true
+  },
+  {
+   "id": "261202-167",
+   "title": "Santehniķis",
+   "reg": "40003109638",
+   "place": "Rāmuļu iela 24, Rīga",
+   "from": 1300.0,
+   "to": 1300.0,
+   "deadline": "2026-12-31",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/471772707",
    "strong": true
   },
   {
