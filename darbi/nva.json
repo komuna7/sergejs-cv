@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04",
- "scanned": 1060,
+ "updated": "2026-12-05",
+ "scanned": 1047,
  "jobs": [
   {
    "id": "261120-74",
@@ -171,18 +171,6 @@
    "strong": true
   },
   {
-   "id": "261103-197",
-   "title": "Santehniķis",
-   "reg": "40103280684",
-   "place": "Institūta iela 14, Ulbroka, Stopiņu pag., Ropažu nov.",
-   "from": 1600.0,
-   "to": 2000.0,
-   "deadline": "2026-12-31",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/468309155",
-   "strong": true
-  },
-  {
    "id": "261202-167",
    "title": "Santehniķis",
    "reg": "40003109638",
@@ -192,6 +180,18 @@
    "deadline": "2026-12-31",
    "load": "Viena vesela slodze",
    "url": "https://cvvp.nva.gov.lv/#/pub/vakances/471772707",
+   "strong": true
+  },
+  {
+   "id": "261103-197",
+   "title": "Santehniķis",
+   "reg": "40103280684",
+   "place": "Institūta iela 14, Ulbroka, Stopiņu pag., Ropažu nov.",
+   "from": 1600.0,
+   "to": 2000.0,
+   "deadline": "2026-12-31",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/468309155",
    "strong": true
   },
   {
