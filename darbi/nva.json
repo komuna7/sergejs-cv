@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06",
- "scanned": 1013,
+ "updated": "2026-12-07",
+ "scanned": 1030,
  "jobs": [
   {
    "id": "261120-74",
@@ -123,18 +123,6 @@
    "strong": true
   },
   {
-   "id": "261202-100",
-   "title": "Remontstrādnieks",
-   "reg": "90000024455",
-   "place": "Skolas iela 2, Ikšķile, Ogres nov.",
-   "from": 810.0,
-   "to": 810.0,
-   "deadline": "2026-12-30",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/471730854",
-   "strong": true
-  },
-  {
    "id": "261021-9",
    "title": "Santehniķis",
    "reg": "40003619950",
@@ -204,6 +192,42 @@
    "deadline": "2026-12-31",
    "load": "Viena vesela slodze",
    "url": "https://cvvp.nva.gov.lv/#/pub/vakances/467117026",
+   "strong": true
+  },
+  {
+   "id": "261207-119",
+   "title": "Siltumiekārtu remontatslēdznieks",
+   "reg": "40003286750",
+   "place": "Pildas iela 43, Rīga",
+   "from": 1475.0,
+   "to": 1735.0,
+   "deadline": "2027-01-04",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/472211548",
+   "strong": true
+  },
+  {
+   "id": "261207-122",
+   "title": "Siltumiekārtu remontatslēdznieks",
+   "reg": "40003286750",
+   "place": "Kandavas iela 16, Rīga",
+   "from": 1475.0,
+   "to": 1735.0,
+   "deadline": "2027-01-04",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/472211994",
+   "strong": true
+  },
+  {
+   "id": "261207-116",
+   "title": "Siltumiekārtu remontatslēdznieks",
+   "reg": "40003286750",
+   "place": "Pildas iela 43, Rīga",
+   "from": 1540.0,
+   "to": 1925.0,
+   "deadline": "2027-01-04",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/472211052",
    "strong": true
   },
   {
