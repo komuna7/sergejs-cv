@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07",
- "scanned": 1030,
+ "updated": "2026-12-08",
+ "scanned": 1078,
  "jobs": [
   {
    "id": "261120-74",
@@ -240,6 +240,18 @@
    "deadline": "2027-01-31",
    "load": "Viena vesela slodze",
    "url": "https://cvvp.nva.gov.lv/#/pub/vakances/467707183",
+   "strong": true
+  },
+  {
+   "id": "261208-30",
+   "title": "Santehniķis",
+   "reg": "44103029458",
+   "place": "Ausekļa iela 5, Sigulda, Siguldas nov.",
+   "from": 1000.0,
+   "to": 1700.0,
+   "deadline": "2027-01-31",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/472264208",
    "strong": true
   },
   {
