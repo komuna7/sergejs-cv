@@ -1,19 +1,7 @@
 {
- "updated": "2026-12-08",
- "scanned": 1078,
+ "updated": "2026-12-09",
+ "scanned": 1113,
  "jobs": [
-  {
-   "id": "261120-74",
-   "title": "Remontatslēdznieks",
-   "reg": "40103023035",
-   "place": "Bauskas iela 209, Rīga",
-   "from": 1545.0,
-   "to": 1545.0,
-   "deadline": "2026-12-09",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/470670236",
-   "strong": true
-  },
   {
    "id": "261110-24",
    "title": "Remontstrādnieks",
@@ -159,18 +147,6 @@
    "strong": true
   },
   {
-   "id": "261202-167",
-   "title": "Santehniķis",
-   "reg": "40003109638",
-   "place": "Rāmuļu iela 24, Rīga",
-   "from": 1300.0,
-   "to": 1300.0,
-   "deadline": "2026-12-31",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/471772707",
-   "strong": true
-  },
-  {
    "id": "261103-197",
    "title": "Santehniķis",
    "reg": "40103280684",
@@ -180,6 +156,18 @@
    "deadline": "2026-12-31",
    "load": "Viena vesela slodze",
    "url": "https://cvvp.nva.gov.lv/#/pub/vakances/468309155",
+   "strong": true
+  },
+  {
+   "id": "261202-167",
+   "title": "Santehniķis",
+   "reg": "40003109638",
+   "place": "Rāmuļu iela 24, Rīga",
+   "from": 1300.0,
+   "to": 1300.0,
+   "deadline": "2026-12-31",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/471772707",
    "strong": true
   },
   {
@@ -231,6 +219,18 @@
    "strong": true
   },
   {
+   "id": "261209-72",
+   "title": "Remontatslēdznieks",
+   "reg": "40003619950",
+   "place": "Vienības gatve 16, Rīga",
+   "from": 1510.0,
+   "to": 1737.0,
+   "deadline": "2027-01-31",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/472433803",
+   "strong": true
+  },
+  {
    "id": "261028-50",
    "title": "Remontstrādnieks",
    "reg": "90000012827",
@@ -255,15 +255,15 @@
    "strong": true
   },
   {
-   "id": "261012-53",
+   "id": "261209-66",
    "title": "Palīgstrādnieks",
-   "reg": "40900035103",
-   "place": "Juglaskrasti, Ropaži, Ropažu pag., Ropažu nov.",
-   "from": 780.0,
-   "to": 816.0,
-   "deadline": "2026-12-11",
+   "reg": "40003619950",
+   "place": "Kleistu iela 28, Rīga",
+   "from": 6.58,
+   "to": 7.57,
+   "deadline": "2027-01-31",
    "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/466277398",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/472431658",
    "strong": false
   }
  ]
