@@ -1,31 +1,7 @@
 {
- "updated": "2026-12-09",
- "scanned": 1113,
+ "updated": "2026-12-10",
+ "scanned": 1120,
  "jobs": [
-  {
-   "id": "261110-24",
-   "title": "Remontstrādnieks",
-   "reg": "90000013771",
-   "place": "Brīvības gatve 333, Rīga",
-   "from": 1050.0,
-   "to": 1050.0,
-   "deadline": "2026-12-10",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/468856438",
-   "strong": true
-  },
-  {
-   "id": "261110-25",
-   "title": "Remontstrādnieks",
-   "reg": "90000013771",
-   "place": "Dzirciema iela 16, Rīga",
-   "from": 1050.0,
-   "to": 1050.0,
-   "deadline": "2026-12-10",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/468856793",
-   "strong": true
-  },
   {
    "id": "261123-123",
    "title": "Santehniķis",
@@ -108,6 +84,18 @@
    "deadline": "2026-12-30",
    "load": "Nepilna slodze",
    "url": "https://cvvp.nva.gov.lv/#/pub/vakances/471097257",
+   "strong": true
+  },
+  {
+   "id": "261210-1",
+   "title": "Remontstrādnieks",
+   "reg": "90000024455",
+   "place": "Skolas iela 2, Ikšķile, Ogres nov.",
+   "from": 810.0,
+   "to": 810.0,
+   "deadline": "2026-12-30",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/472495742",
    "strong": true
   },
   {
@@ -216,6 +204,18 @@
    "deadline": "2027-01-04",
    "load": "Viena vesela slodze",
    "url": "https://cvvp.nva.gov.lv/#/pub/vakances/472211052",
+   "strong": true
+  },
+  {
+   "id": "261210-123",
+   "title": "Ēku ekspluatācijas un aprīkojuma nodrošinājuma inženieris",
+   "reg": "90000057827",
+   "place": "Mūkusalas iela 3, Rīga",
+   "from": 1800.0,
+   "to": 1915.0,
+   "deadline": "2027-01-17",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/472599128",
    "strong": true
   },
   {
