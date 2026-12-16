@@ -1,19 +1,7 @@
 {
- "updated": "2026-12-14",
- "scanned": 1062,
+ "updated": "2026-12-15",
+ "scanned": 1081,
  "jobs": [
-  {
-   "id": "261123-123",
-   "title": "Santehniķis",
-   "reg": "40900021777",
-   "place": "Mālkalnes prospekts 43, Ogre, Ogres nov.",
-   "from": 855.0,
-   "to": 855.0,
-   "deadline": "2026-12-15",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/470825929",
-   "strong": true
-  },
   {
    "id": "261120-71",
    "title": "Remontatslēdznieks",
@@ -75,18 +63,6 @@
    "strong": true
   },
   {
-   "id": "261125-106",
-   "title": "Remontstrādnieks",
-   "reg": "40900010063",
-   "place": "Firsa Sadovņikova iela 20A, Rīga",
-   "from": 390.0,
-   "to": 390.0,
-   "deadline": "2026-12-30",
-   "load": "Nepilna slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/471097257",
-   "strong": true
-  },
-  {
    "id": "261210-1",
    "title": "Remontstrādnieks",
    "reg": "90000024455",
@@ -135,18 +111,6 @@
    "strong": true
   },
   {
-   "id": "261202-167",
-   "title": "Santehniķis",
-   "reg": "40003109638",
-   "place": "Rāmuļu iela 24, Rīga",
-   "from": 1300.0,
-   "to": 1300.0,
-   "deadline": "2026-12-31",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/471772707",
-   "strong": true
-  },
-  {
    "id": "261103-197",
    "title": "Santehniķis",
    "reg": "40103280684",
@@ -156,6 +120,18 @@
    "deadline": "2026-12-31",
    "load": "Viena vesela slodze",
    "url": "https://cvvp.nva.gov.lv/#/pub/vakances/468309155",
+   "strong": true
+  },
+  {
+   "id": "261202-167",
+   "title": "Santehniķis",
+   "reg": "40003109638",
+   "place": "Rāmuļu iela 24, Rīga",
+   "from": 1300.0,
+   "to": 1300.0,
+   "deadline": "2026-12-31",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/471772707",
    "strong": true
   },
   {
@@ -265,6 +241,30 @@
    "load": "Viena vesela slodze",
    "url": "https://cvvp.nva.gov.lv/#/pub/vakances/472264208",
    "strong": true
+  },
+  {
+   "id": "261214-126",
+   "title": "Dzīvojamo māju/ īpašumu apsaimniekošanas SPECIĀLISTS",
+   "reg": "40003457109",
+   "place": "Pilsoņu iela 13, Rīga",
+   "from": 2100.0,
+   "to": 2100.0,
+   "deadline": "2027-01-31",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/473653349",
+   "strong": false
+  },
+  {
+   "id": "261215-114",
+   "title": "Palīgstrādnieks",
+   "reg": "40003294758",
+   "place": "Talejas iela 1, Rīga",
+   "from": 1400.0,
+   "to": 1400.0,
+   "deadline": "2027-01-31",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/473772911",
+   "strong": false
   },
   {
    "id": "261209-66",
