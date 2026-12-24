@@ -1,31 +1,7 @@
 {
- "updated": "2026-12-22",
- "scanned": 1079,
+ "updated": "2026-12-23",
+ "scanned": 1084,
  "jobs": [
-  {
-   "id": "261109-50",
-   "title": "Santehniķis",
-   "reg": "40103073411",
-   "place": "Priedes 4 - 57, Silakrogs, Ropažu pag., Ropažu nov.",
-   "from": 1600.0,
-   "to": 2000.0,
-   "deadline": "2026-12-23",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/468740599",
-   "strong": true
-  },
-  {
-   "id": "261123-102",
-   "title": "Santehniķis",
-   "reg": "50003182001",
-   "place": "Celtnieku iela 3, Olaine, Olaines nov.",
-   "from": 1580.0,
-   "to": 1690.0,
-   "deadline": "2026-12-23",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/470808008",
-   "strong": true
-  },
   {
    "id": "261210-1",
    "title": "Remontstrādnieks",
@@ -75,18 +51,6 @@
    "strong": true
   },
   {
-   "id": "261202-167",
-   "title": "Santehniķis",
-   "reg": "40003109638",
-   "place": "Rāmuļu iela 24, Rīga",
-   "from": 1300.0,
-   "to": 1300.0,
-   "deadline": "2026-12-31",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/471772707",
-   "strong": true
-  },
-  {
    "id": "261103-197",
    "title": "Santehniķis",
    "reg": "40103280684",
@@ -96,6 +60,18 @@
    "deadline": "2026-12-31",
    "load": "Viena vesela slodze",
    "url": "https://cvvp.nva.gov.lv/#/pub/vakances/468309155",
+   "strong": true
+  },
+  {
+   "id": "261202-167",
+   "title": "Santehniķis",
+   "reg": "40003109638",
+   "place": "Rāmuļu iela 24, Rīga",
+   "from": 1300.0,
+   "to": 1300.0,
+   "deadline": "2026-12-31",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/471772707",
    "strong": true
   },
   {
