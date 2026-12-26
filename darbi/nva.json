@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24",
- "scanned": 1075,
+ "updated": "2026-12-25",
+ "scanned": 1064,
  "jobs": [
   {
    "id": "261210-1",
@@ -51,18 +51,6 @@
    "strong": true
   },
   {
-   "id": "261202-167",
-   "title": "Santehniķis",
-   "reg": "40003109638",
-   "place": "Rāmuļu iela 24, Rīga",
-   "from": 1300.0,
-   "to": 1300.0,
-   "deadline": "2026-12-31",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/471772707",
-   "strong": true
-  },
-  {
    "id": "261103-197",
    "title": "Santehniķis",
    "reg": "40103280684",
@@ -72,6 +60,18 @@
    "deadline": "2026-12-31",
    "load": "Viena vesela slodze",
    "url": "https://cvvp.nva.gov.lv/#/pub/vakances/468309155",
+   "strong": true
+  },
+  {
+   "id": "261202-167",
+   "title": "Santehniķis",
+   "reg": "40003109638",
+   "place": "Rāmuļu iela 24, Rīga",
+   "from": 1300.0,
+   "to": 1300.0,
+   "deadline": "2026-12-31",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/471772707",
    "strong": true
   },
   {
