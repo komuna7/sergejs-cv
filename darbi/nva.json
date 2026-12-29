@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27",
- "scanned": 1040,
+ "updated": "2026-12-28",
+ "scanned": 1029,
  "jobs": [
   {
    "id": "261210-1",
@@ -27,18 +27,6 @@
    "strong": true
   },
   {
-   "id": "261130-46",
-   "title": "Tehniskais strādnieks",
-   "reg": "90000082152",
-   "place": "Klintslejas 4, Murjāņi, Sējas pag., Saulkrastu nov.",
-   "from": 820.0,
-   "to": 850.0,
-   "deadline": "2026-12-30",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/471412130",
-   "strong": true
-  },
-  {
    "id": "261103-105",
    "title": "Ēku ekspluatācijas un aprīkojuma nodrošinājuma inženieris",
    "reg": "90009225180",
@@ -48,6 +36,18 @@
    "deadline": "2026-12-30",
    "load": "Viena vesela slodze",
    "url": "https://cvvp.nva.gov.lv/#/pub/vakances/468271900",
+   "strong": true
+  },
+  {
+   "id": "261228-88",
+   "title": "Ēku un apsaimniekojamās teritorijas pārzinis",
+   "reg": "90001893339",
+   "place": "Ķekava, Ķekavas nov.",
+   "from": 1264.0,
+   "to": 1507.0,
+   "deadline": "2026-12-30",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/474642430",
    "strong": true
   },
   {
@@ -207,6 +207,18 @@
    "strong": true
   },
   {
+   "id": "261130-46",
+   "title": "Tehniskais strādnieks",
+   "reg": "90000082152",
+   "place": "Klintslejas 4, Murjāņi, Sējas pag., Saulkrastu nov.",
+   "from": 820.0,
+   "to": 850.0,
+   "deadline": "2027-02-01",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/471412130",
+   "strong": true
+  },
+  {
    "id": "261214-126",
    "title": "Dzīvojamo māju/ īpašumu apsaimniekošanas SPECIĀLISTS",
    "reg": "40003457109",
@@ -240,6 +252,18 @@
    "deadline": "2027-01-31",
    "load": "Viena vesela slodze",
    "url": "https://cvvp.nva.gov.lv/#/pub/vakances/472431658",
+   "strong": false
+  },
+  {
+   "id": "261228-63",
+   "title": "Palīgstrādnieks",
+   "reg": "40003619950",
+   "place": "Brīvības iela 191, Rīga",
+   "from": 980.0,
+   "to": 1127.0,
+   "deadline": "2027-02-28",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/474603886",
    "strong": false
   }
  ]
