@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28",
- "scanned": 1029,
+ "updated": "2026-12-29",
+ "scanned": 1027,
  "jobs": [
   {
    "id": "261210-1",
@@ -42,24 +42,12 @@
    "id": "261228-88",
    "title": "Ēku un apsaimniekojamās teritorijas pārzinis",
    "reg": "90001893339",
-   "place": "Ķekava, Ķekavas nov.",
+   "place": "Gaismas iela 19 k-8, Ķekava, Ķekavas nov.",
    "from": 1264.0,
    "to": 1507.0,
    "deadline": "2026-12-30",
    "load": "Viena vesela slodze",
    "url": "https://cvvp.nva.gov.lv/#/pub/vakances/474642430",
-   "strong": true
-  },
-  {
-   "id": "261103-197",
-   "title": "Santehniķis",
-   "reg": "40103280684",
-   "place": "Institūta iela 14, Ulbroka, Stopiņu pag., Ropažu nov.",
-   "from": 1600.0,
-   "to": 2000.0,
-   "deadline": "2026-12-31",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/468309155",
    "strong": true
   },
   {
@@ -72,18 +60,6 @@
    "deadline": "2026-12-31",
    "load": "Viena vesela slodze",
    "url": "https://cvvp.nva.gov.lv/#/pub/vakances/471772707",
-   "strong": true
-  },
-  {
-   "id": "261021-71",
-   "title": "Tehniskais strādnieks",
-   "reg": "40900009897",
-   "place": "Kurzemes prospekts 158, Rīga",
-   "from": 780.0,
-   "to": 780.0,
-   "deadline": "2026-12-31",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/467117026",
    "strong": true
   },
   {
@@ -123,18 +99,6 @@
    "strong": true
   },
   {
-   "id": "261211-17",
-   "title": "Remontatslēdznieks",
-   "reg": "40103023035",
-   "place": "Bauskas iela 209, Rīga",
-   "from": 1545.0,
-   "to": 1545.0,
-   "deadline": "2027-01-10",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/472677501",
-   "strong": true
-  },
-  {
    "id": "261210-123",
    "title": "Ēku ekspluatācijas un aprīkojuma nodrošinājuma inženieris",
    "reg": "90000057827",
@@ -168,6 +132,18 @@
    "deadline": "2027-01-24",
    "load": "Viena vesela slodze",
    "url": "https://cvvp.nva.gov.lv/#/pub/vakances/474212400",
+   "strong": true
+  },
+  {
+   "id": "261229-40",
+   "title": "Tehniskais strādnieks",
+   "reg": "40900009897",
+   "place": "Kurzemes prospekts 158, Rīga",
+   "from": 820.0,
+   "to": 820.0,
+   "deadline": "2027-01-29",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/474709752",
    "strong": true
   },
   {
@@ -231,18 +207,6 @@
    "strong": false
   },
   {
-   "id": "261215-114",
-   "title": "Palīgstrādnieks",
-   "reg": "40003294758",
-   "place": "Talejas iela 1, Rīga",
-   "from": 1400.0,
-   "to": 1400.0,
-   "deadline": "2027-01-31",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/473772911",
-   "strong": false
-  },
-  {
    "id": "261209-66",
    "title": "Palīgstrādnieks",
    "reg": "40003619950",
@@ -252,6 +216,18 @@
    "deadline": "2027-01-31",
    "load": "Viena vesela slodze",
    "url": "https://cvvp.nva.gov.lv/#/pub/vakances/472431658",
+   "strong": false
+  },
+  {
+   "id": "261215-114",
+   "title": "Palīgstrādnieks",
+   "reg": "40003294758",
+   "place": "Talejas iela 1, Rīga",
+   "from": 1400.0,
+   "to": 1400.0,
+   "deadline": "2027-01-31",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/473772911",
    "strong": false
   },
   {
