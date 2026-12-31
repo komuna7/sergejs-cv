@@ -1,55 +1,7 @@
 {
- "updated": "2026-12-29",
- "scanned": 1027,
+ "updated": "2026-12-30",
+ "scanned": 920,
  "jobs": [
-  {
-   "id": "261210-1",
-   "title": "Remontstrādnieks",
-   "reg": "90000024455",
-   "place": "Skolas iela 2, Ikšķile, Ogres nov.",
-   "from": 810.0,
-   "to": 810.0,
-   "deadline": "2026-12-30",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/472495742",
-   "strong": true
-  },
-  {
-   "id": "261021-9",
-   "title": "Santehniķis",
-   "reg": "40003619950",
-   "place": "Brīvības iela 191, Rīga",
-   "from": 1510.0,
-   "to": 1737.0,
-   "deadline": "2026-12-30",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/467055256",
-   "strong": true
-  },
-  {
-   "id": "261103-105",
-   "title": "Ēku ekspluatācijas un aprīkojuma nodrošinājuma inženieris",
-   "reg": "90009225180",
-   "place": "Ādažu militārā bāze, Kadaga, Ādažu pag., Ādažu nov.",
-   "from": 1619.0,
-   "to": 1798.0,
-   "deadline": "2026-12-30",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/468271900",
-   "strong": true
-  },
-  {
-   "id": "261228-88",
-   "title": "Ēku un apsaimniekojamās teritorijas pārzinis",
-   "reg": "90001893339",
-   "place": "Gaismas iela 19 k-8, Ķekava, Ķekavas nov.",
-   "from": 1264.0,
-   "to": 1507.0,
-   "deadline": "2026-12-30",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/474642430",
-   "strong": true
-  },
   {
    "id": "261202-167",
    "title": "Santehniķis",
@@ -207,18 +159,6 @@
    "strong": false
   },
   {
-   "id": "261209-66",
-   "title": "Palīgstrādnieks",
-   "reg": "40003619950",
-   "place": "Kleistu iela 28, Rīga",
-   "from": 6.58,
-   "to": 7.57,
-   "deadline": "2027-01-31",
-   "load": "Viena vesela slodze",
-   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/472431658",
-   "strong": false
-  },
-  {
    "id": "261215-114",
    "title": "Palīgstrādnieks",
    "reg": "40003294758",
@@ -228,6 +168,18 @@
    "deadline": "2027-01-31",
    "load": "Viena vesela slodze",
    "url": "https://cvvp.nva.gov.lv/#/pub/vakances/473772911",
+   "strong": false
+  },
+  {
+   "id": "261209-66",
+   "title": "Palīgstrādnieks",
+   "reg": "40003619950",
+   "place": "Kleistu iela 28, Rīga",
+   "from": 6.58,
+   "to": 7.57,
+   "deadline": "2027-01-31",
+   "load": "Viena vesela slodze",
+   "url": "https://cvvp.nva.gov.lv/#/pub/vakances/472431658",
    "strong": false
   },
   {
